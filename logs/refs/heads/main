@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 06f285e423133ac08a4cfc16fef91c058582175d RuVerr <ruvermishyan@gmail.com> 1756482647 +0400	commit (initial): init: react + vite
+06f285e423133ac08a4cfc16fef91c058582175d 06f285e423133ac08a4cfc16fef91c058582175d RuVerr <ruvermishyan@gmail.com> 1756482684 +0400	Branch: renamed refs/heads/main to refs/heads/main
+06f285e423133ac08a4cfc16fef91c058582175d 0088daab24b13c334d1aba77169a6f57432ff409 RuVerr <ruvermishyan@gmail.com> 1756492130 +0400	commit: correcting paths to images
+0088daab24b13c334d1aba77169a6f57432ff409 3b48940749426717e5ceb3148837a57c40854b1a RuVerr <ruvermishyan@gmail.com> 1756492964 +0400	commit: correction of margins in homeHead and in forms correction of the button in sign in transition to sign up
+3b48940749426717e5ceb3148837a57c40854b1a acbbbd9e8bbae93538edf0a87b32bea19e2cb823 RuVerr <ruvermishyan@gmail.com> 1756744955 +0400	commit: 1.Bugs with windows confirmed 2.Font size fix 3.Endless carousel of partners
+acbbbd9e8bbae93538edf0a87b32bea19e2cb823 4210406f2881abbe5417778a92e7ad4cd885c5d7 RuVerr <ruvermishyan@gmail.com> 1756752779 +0400	commit: Fixed 1.Header height 2.Fonts 3.Fonts for card navigation 4.Added a hook to monitor which screen is currently on to make sure that scss only works with public, I did not want to drag files 5.Fixed the shadow in the reviews, more precisely removed
